@@ -58,7 +58,7 @@ bool attach(int w,int h){
     good(DCompositionCreateDevice(dx.Get(),IID_PPV_ARGS(&compositor)));
     good(compositor->CreateTargetForHwnd(parent,TRUE,&target));good(compositor->CreateVisual(&visual));
     good(visual->SetContent(swap.Get()));good(target->SetRoot(visual.Get()));
-    createHud();SetWindowTextW(parent,L"仿刺客信条编年史关卡小游戏设计");log("Composited game display ready");return true;
+    createHud();SetWindowTextW(parent,L"Chronicles Level Design Study");log("Composited game display ready");return true;
 }
 void hud(){
     if(batches.empty())return;

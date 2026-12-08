@@ -17,7 +17,7 @@ extern "C" {
     __declspec(dllimport) int __stdcall MoTest(int);
 }
 
-constexpr wchar_t title[] = L"仿刺客信条编年史关卡小游戏设计";
+constexpr wchar_t title[] = L"Chronicles Level Design Study";
 
 LRESULT CALLBACK handleWindow(HWND window, UINT message, WPARAM key, LPARAM data) {
     if (message == WM_DESTROY) {

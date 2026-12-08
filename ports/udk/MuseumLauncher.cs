@@ -15,7 +15,7 @@ class MuseumLauncher {
         while(timer.ElapsedMilliseconds<20000 && !game.WaitForExit(100)){
             game.Refresh();
             IntPtr window=game.MainWindowHandle;
-            if(window==IntPtr.Zero || game.MainWindowTitle!="仿刺客信条编年史关卡小游戏设计")continue;
+            if(window==IntPtr.Zero || game.MainWindowTitle!="Chronicles Level Design Study")continue;
             IntPtr foreground=GetForegroundWindow();
             if(foreground==startingWindow || foreground==IntPtr.Zero)SetForegroundWindow(window);
             return;
@@ -73,7 +73,7 @@ class MuseumLauncher {
                 return game.ExitCode;
             }
         } catch (Exception e) {
-            MessageBox.Show("无法启动展厅。请把启动器与 Runtime 文件夹放在一起。\n" + e.Message, "仿刺客信条编年史关卡小游戏设计");
+            MessageBox.Show("无法启动展厅。请把启动器与 Runtime 文件夹放在一起。\n" + e.Message, "Chronicles Level Design Study");
             return 1;
         }
     }

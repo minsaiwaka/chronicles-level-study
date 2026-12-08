@@ -47,7 +47,7 @@ def make():
 def title():
     image=Image.new('RGBA',(1920,1080))
     draw=ImageDraw.Draw(image)
-    for label,y,size in [('仿刺客信条编年史',435,72),('关卡小游戏设计',553,86),('ENTER',947,30)]:
+    for label,y,size in [('Chronicles',435,86),('Level Design Study',553,72),('ENTER',947,30)]:
         draw.text((960,y),label,font=ImageFont.truetype(str(fonts['serif']),size),fill='#27382e',anchor='mm')
     return image
 

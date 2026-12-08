@@ -1,4 +1,4 @@
-# 仿刺客信条编年史关卡小游戏设计 · 设计说明
+# Chronicles Level Design Study · 设计说明
 
 ## 从主廊到后廊
 

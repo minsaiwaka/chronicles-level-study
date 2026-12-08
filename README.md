@@ -1,4 +1,6 @@
-# 仿刺客信条编年史关卡小游戏设计
+# Chronicles Level Design Study
+
+A 2.5D museum stealth game inspired by Assassin's Creed Chronicles.
 
 一个可以在 Windows 上独立运行的 2.5D 横版潜行小游戏。观众在博物馆里被一幅画卷吸入画中，必须穿过序厅、长卷厅和转运廊，找回两件文物才能离开。关卡借鉴《刺客信条编年史》的侧视构图和前后景通路，把潜行放在玻璃幕墙、展柜与下沉展厅之间。本项目为独立制作的非官方作品。
 

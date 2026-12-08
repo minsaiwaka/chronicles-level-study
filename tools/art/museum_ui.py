@@ -124,7 +124,7 @@ def install():
         w=round(font(15,'sans').getlength(title)/S)+max(24,8+len(keycap)*7)+31
         im=add(key,new(w+1,38));button(im,0,0,title,keycap,invert)
     for k,heading,txt in [('pause','暂停','当前展厅与入藏进度已保留。'),('caught','行迹已露','巡馆员发现了你，即将返回检查点。'),('end','画外归来','见日之光镜与蔡侯青铜簠已归馆。')]:
-        im=add(k,new(500,242,paper));logo(im,31,28,1);text(im,65,31,'仿刺客信条编年史关卡小游戏设计',16,muted,'serif')
+        im=add(k,new(500,242,paper));logo(im,31,28,1);text(im,65,31,'Chronicles Level Design Study',16,muted,'serif')
         stroke(im,(30,60,468,60),line);text(im,30,80,heading,40,ink,'serif');text(im,33,143,txt,17,muted)
     im=add('focusHint',new(231,37));box(im,(1,1,229,35),'#344b45','#b5a57c',r=4)
     icon(im,10,7,'mouse',cream,21);text(im,42,10,'单击游戏窗口以继续操作',15,cream)
