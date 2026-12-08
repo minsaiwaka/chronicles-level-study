@@ -27,7 +27,7 @@ A 2.5D museum stealth game inspired by Assassin's Creed Chronicles.
 | 工具 | 用途 |
 | --- | --- |
 | Python 3.13、NumPy、SciPy、Pillow | 生成动作、贴图、界面和音频 |
-| Blender 5.3 | 以后台模式生成展厅和展品模型 |
+| Blender 5.3 | 模式生成 |
 | Visual Studio 2022 或其 Build Tools | 安装“使用 C++ 的桌面开发”、MSVC x86/x64 和 Windows SDK，编译 32 位窗口程序与 DLL |
 | Windows 中文字体 | 默认读取宋体和微软雅黑绘制中文，西文使用 Arial 和 Georgia |
 
