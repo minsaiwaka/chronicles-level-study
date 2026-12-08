@@ -2,6 +2,13 @@
 
 A 2.5D museum stealth game inspired by Assassin's Creed Chronicles.
 
+<img width="1920" height="1080" alt="前后景连桥" src="https://github.com/user-attachments/assets/bc1e973c-1863-40fd-9b1a-29ebf2e1ef92" />
+
+<img width="1920" height="1080" alt="底层展厅" src="https://github.com/user-attachments/assets/4d511101-caa1-458e-97de-565001dea713" />
+
+<img width="1920" height="1080" alt="手机干扰与楼梯" src="https://github.com/user-attachments/assets/d8012792-e37b-4879-acbd-a4b9b7638073" />
+
+
 一个可以在 Windows 上独立运行的 2.5D 横版潜行小游戏。观众在博物馆里被一幅画卷吸入画中，必须穿过序厅、长卷厅和转运廊，找回两件文物才能离开。关卡借鉴《刺客信条编年史》的侧视构图和前后景通路，把潜行放在玻璃幕墙、展柜与下沉展厅之间。
 
 本项目为独立制作的非官方作品。
