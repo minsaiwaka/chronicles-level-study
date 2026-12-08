@@ -1,0 +1,20 @@
+LIBRARY MoScene
+EXPORTS
+MoInit=_MoInit@0
+MoImageSize=_MoImageSize@8
+MoReadImage=_MoReadImage@8
+MoFrame=_MoFrame@16
+MoWorld=_MoWorld@12
+MoPresent=_MoPresent@8
+MoSnapshot=_MoSnapshot@0
+MoInspect=_MoInspect@4
+MoShutdown=_MoShutdown@0
+MoDraw=_MoDraw@8
+MoBatchInfo=_MoBatchInfo@8
+MoTest=_MoTest@4
+
+MoRotate=_MoRotate@8
+
+MoPointer=_MoPointer@12
+
+MoWindowEvent=_MoWindowEvent@16

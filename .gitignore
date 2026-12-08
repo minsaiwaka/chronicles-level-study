@@ -1,0 +1,10 @@
+/build/
+/.venv/
+/.vs/
+__pycache__/
+*.py[cod]
+*.blend1
+*.log
+.env
+.env.*
+Thumbs.db
